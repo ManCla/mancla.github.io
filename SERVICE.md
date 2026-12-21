@@ -13,6 +13,7 @@ I served as reviewer for the following journals (an updated list with counter is
  * Transactions on Autonomous and Adaptive Systems (**TAAS**)
  * Transactions on Embedded Computing Systems (**TECS**)
  * Transactions on Cyber-Physical Systems (**TCPS**)
+ * The International Journal of Time-Critical Computing Systems (**RTS**)
 
 I served as reviewer (or sub-reviewer) for the following conferences:
 
